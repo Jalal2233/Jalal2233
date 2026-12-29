@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-**Jalal2233/Jalal2233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...<h1 align="center">Muhammad Jalal Amir</h1>
+<h1 align="center">Muhammad Jalal Amir</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=800&color=FF7A00&center=true&vCenter=true&width=720&lines=Aspiring+Agentic+AI+%26+Automation+Developer;Python+%7C+FastAPI+%7C+n8n;RAG+%7C+LangGraph+%7C+AI+Agents;Data+Analytics+%7C+SQL+%7C+Power+BI" alt="Typing animation" />
@@ -63,9 +54,3 @@ Exploratory analysis of Airbnb listings, pricing, availability, and room types a
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
