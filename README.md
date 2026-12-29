@@ -34,6 +34,7 @@ Exploratory analysis of Airbnb listings, pricing, availability, and room types a
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,fastapi,ts,nextjs,nodejs,mongodb,postgres,git,github" alt="Tech stack" />
+  <img src="https://cdn.simpleicons.org/n8n/FF6D5A" width="48" height="48" alt="n8n" />
 </p>
 
 <p align="center">
@@ -43,8 +44,11 @@ Exploratory analysis of Airbnb listings, pricing, availability, and room types a
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jalal2233&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jalal2233&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jalal2233/Jalal2233/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jalal2233/Jalal2233/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Jalal2233/Jalal2233/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ## Connect
@@ -53,4 +57,8 @@ Exploratory analysis of Airbnb listings, pricing, availability, and room types a
   <a href="https://www.linkedin.com/in/muhammad-jalal-amir-3306b7218/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF7A00&height=80&section=footer" alt="Wave animation" />
 </p>
